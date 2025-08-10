@@ -1,0 +1,246 @@
+2025-08-09 14:04:47,857 INFO file_converter Starting File Converter MCP Server...
+2025-08-09 14:08:50,907 INFO file_converter Starting File Converter MCP Server...
+2025-08-09 14:46:38,155 INFO file_converter Starting File Converter MCP Server...
+2025-08-09 14:46:38,175 INFO mcp.server.lowlevel.server Processing request of type ListToolsRequest
+2025-08-09 14:46:38,177 INFO mcp.server.lowlevel.server Processing request of type ListResourcesRequest
+2025-08-09 14:46:38,185 INFO mcp.server.lowlevel.server Processing request of type ListPromptsRequest
+2025-08-09 14:47:06,405 INFO file_converter Starting File Converter MCP Server...
+2025-08-09 14:47:06,429 INFO mcp.server.lowlevel.server Processing request of type ListToolsRequest
+2025-08-09 14:47:06,430 INFO mcp.server.lowlevel.server Processing request of type ListResourcesRequest
+2025-08-09 14:47:06,460 INFO mcp.server.lowlevel.server Processing request of type ListPromptsRequest
+2025-08-09 14:57:06,768 INFO mcp.server.lowlevel.server Processing request of type ListResourcesRequest
+2025-08-09 14:57:06,791 INFO mcp.server.lowlevel.server Processing request of type ListPromptsRequest
+2025-08-09 15:07:06,797 INFO mcp.server.lowlevel.server Processing request of type ListResourcesRequest
+2025-08-09 15:07:06,816 INFO mcp.server.lowlevel.server Processing request of type ListPromptsRequest
+2025-08-09 15:14:27,179 ERROR file_converter Error in convert_pdf_to_image: [Errno 2] No such file or directory: 'string\\tmp9b3s0eep_page1.png'
+Traceback (most recent call last):
+  File "C:\Users\HP\file_converter\utils.py", line 96, in convert_pdf_to_image
+    img.save(out_path, "PNG")
+  File "C:\Users\HP\file_converter\.venv\Lib\site-packages\PIL\Image.py", line 2583, in save
+    fp = builtins.open(filename, "w+b")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'string\\tmp9b3s0eep_page1.png'
+
+2025-08-09 15:15:52,901 INFO file_converter PDF converted to images: ['C:\\Users\\HP\\AppData\\Local\\Temp\\tmp_u0mdtz0_page1.png']
+2025-08-09 15:17:06,873 INFO mcp.server.lowlevel.server Processing request of type ListResourcesRequest
+2025-08-09 15:17:06,947 INFO mcp.server.lowlevel.server Processing request of type ListPromptsRequest
+2025-08-09 15:27:06,770 INFO mcp.server.lowlevel.server Processing request of type ListResourcesRequest
+2025-08-09 15:27:06,782 INFO mcp.server.lowlevel.server Processing request of type ListPromptsRequest
+2025-08-09 15:37:06,764 INFO mcp.server.lowlevel.server Processing request of type ListResourcesRequest
+2025-08-09 15:37:06,770 INFO mcp.server.lowlevel.server Processing request of type ListPromptsRequest
+2025-08-09 15:47:06,780 INFO mcp.server.lowlevel.server Processing request of type ListResourcesRequest
+2025-08-09 15:47:06,812 INFO mcp.server.lowlevel.server Processing request of type ListPromptsRequest
+2025-08-09 15:58:01,766 INFO mcp.server.lowlevel.server Processing request of type ListResourcesRequest
+2025-08-09 15:58:01,783 INFO mcp.server.lowlevel.server Processing request of type ListPromptsRequest
+2025-08-09 16:08:01,763 INFO mcp.server.lowlevel.server Processing request of type ListResourcesRequest
+2025-08-09 16:08:01,778 INFO mcp.server.lowlevel.server Processing request of type ListPromptsRequest
+2025-08-09 16:18:01,762 INFO mcp.server.lowlevel.server Processing request of type ListResourcesRequest
+2025-08-09 16:18:01,766 INFO mcp.server.lowlevel.server Processing request of type ListPromptsRequest
+2025-08-09 21:17:56,728 INFO file_converter Starting File Converter MCP Server...
+2025-08-09 22:24:01,475 INFO file_converter Starting File Converter MCP Server...
+2025-08-09 22:51:39,949 INFO file_converter Starting File Converter MCP Server...
+2025-08-09 22:51:56,882 INFO file_converter Starting File Converter MCP Server...
+2025-08-09 22:52:34,886 INFO file_converter Starting File Converter MCP Server...
+2025-08-09 22:53:51,373 INFO file_converter Starting File Converter MCP Server...
+2025-08-09 22:53:58,984 INFO file_converter Starting File Converter MCP Server...
+2025-08-09 22:54:58,761 INFO file_converter Starting File Converter MCP Server...
+2025-08-09 22:55:05,256 INFO file_converter Starting File Converter MCP Server...
+2025-08-09 22:56:41,634 INFO file_converter Starting File Converter MCP Server...
+2025-08-09 22:56:48,971 INFO file_converter Starting File Converter MCP Server...
+2025-08-09 23:02:26,337 INFO file_converter Starting File Converter MCP Server...
+2025-08-09 23:34:23,951 INFO file_converter Starting File Converter MCP Server...
+2025-08-09 23:34:38,538 INFO file_converter Starting File Converter MCP Server...
+2025-08-09 23:36:33,829 INFO file_converter Starting File Converter MCP Server...
+2025-08-09 23:37:07,593 INFO file_converter Starting File Converter MCP Server...
+2025-08-09 23:39:46,435 INFO file_converter Starting File Converter MCP Server...
+2025-08-09 23:39:54,883 INFO file_converter Starting File Converter MCP Server...
+2025-08-09 23:40:18,275 INFO file_converter Starting File Converter MCP Server...
+2025-08-09 23:46:34,628 INFO file_converter Starting File Converter MCP Server...
+2025-08-09 23:47:09,051 INFO file_converter Starting File Converter MCP Server...
+2025-08-10 10:36:21,896 INFO file_converter Starting File Converter MCP Server...
+2025-08-10 10:36:36,298 INFO file_converter Starting File Converter MCP Server...
+2025-08-10 10:36:42,217 INFO file_converter Starting File Converter MCP Server...
+2025-08-10 10:36:44,161 INFO file_converter Starting File Converter MCP Server...
+2025-08-10 10:36:44,489 INFO mcp.server.lowlevel.server Processing request of type ListToolsRequest
+2025-08-10 10:36:44,492 INFO mcp.server.lowlevel.server Processing request of type ListResourcesRequest
+2025-08-10 10:36:44,605 INFO mcp.server.lowlevel.server Processing request of type ListPromptsRequest
+2025-08-10 10:36:45,899 INFO mcp.server.lowlevel.server Processing request of type ListToolsRequest
+2025-08-10 10:36:45,901 INFO mcp.server.lowlevel.server Processing request of type ListResourcesRequest
+2025-08-10 10:36:46,098 INFO mcp.server.lowlevel.server Processing request of type ListPromptsRequest
+2025-08-10 10:36:47,118 INFO mcp.server.lowlevel.server Processing request of type ListToolsRequest
+2025-08-10 10:36:47,121 INFO mcp.server.lowlevel.server Processing request of type ListResourcesRequest
+2025-08-10 10:36:47,616 INFO mcp.server.lowlevel.server Processing request of type ListPromptsRequest
+2025-08-10 10:40:14,232 INFO file_converter Starting File Converter MCP Server...
+2025-08-10 10:40:20,856 INFO file_converter Starting File Converter MCP Server...
+2025-08-10 10:40:27,258 INFO file_converter Starting File Converter MCP Server...
+2025-08-10 10:43:24,664 INFO file_converter Starting File Converter MCP Server...
+2025-08-10 10:46:47,513 INFO mcp.server.lowlevel.server Processing request of type ListResourcesRequest
+2025-08-10 10:46:47,616 INFO mcp.server.lowlevel.server Processing request of type ListPromptsRequest
+2025-08-10 10:50:56,266 INFO file_converter Starting File Converter MCP Server...
+2025-08-10 10:51:13,915 INFO file_converter Starting File Converter MCP Server...
+2025-08-10 10:53:19,076 INFO file_converter Starting File Converter MCP Server...
+2025-08-10 10:53:19,383 INFO mcp.server.streamable_http_manager StreamableHTTP session manager started
+2025-08-10 10:56:47,357 INFO mcp.server.lowlevel.server Processing request of type ListResourcesRequest
+2025-08-10 10:56:47,473 INFO mcp.server.lowlevel.server Processing request of type ListPromptsRequest
+2025-08-10 10:58:46,836 INFO mcp.server.streamable_http_manager Created new transport with session ID: ffcaf8dfa55c41b8820be0dff5e23f77
+2025-08-10 10:58:48,654 INFO mcp.server.streamable_http_manager Created new transport with session ID: 193a81e4723140e8ab8aec683503459b
+2025-08-10 10:58:48,960 INFO mcp.server.lowlevel.server Processing request of type ListToolsRequest
+2025-08-10 10:58:49,048 INFO mcp.server.lowlevel.server Processing request of type CallToolRequest
+2025-08-10 10:58:49,161 INFO mcp.server.streamable_http Terminating session: 193a81e4723140e8ab8aec683503459b
+2025-08-10 10:59:39,124 INFO mcp.server.streamable_http_manager Created new transport with session ID: a3b3a0cb57c7414dbf18dd5513bdcc4b
+2025-08-10 11:02:30,510 INFO mcp.server.streamable_http_manager StreamableHTTP session manager shutting down
+2025-08-10 11:02:34,102 INFO file_converter Starting File Converter MCP Server...
+2025-08-10 11:02:34,146 INFO mcp.server.streamable_http_manager StreamableHTTP session manager started
+2025-08-10 11:03:09,156 INFO mcp.server.streamable_http_manager Created new transport with session ID: 45ce9b3b632740939f77ec4ac74cb323
+2025-08-10 11:03:16,569 INFO mcp.server.streamable_http_manager Created new transport with session ID: b1d70e414df94252aa1ac1f2665cf849
+2025-08-10 11:03:16,839 INFO mcp.server.lowlevel.server Processing request of type ListToolsRequest
+2025-08-10 11:03:16,944 INFO mcp.server.lowlevel.server Processing request of type CallToolRequest
+2025-08-10 11:03:17,145 INFO mcp.server.streamable_http Terminating session: b1d70e414df94252aa1ac1f2665cf849
+2025-08-10 11:06:14,237 INFO mcp.server.streamable_http_manager Created new transport with session ID: 3ecbab3ba43b445fa6793a5dda1e5862
+2025-08-10 11:06:33,529 INFO mcp.server.streamable_http_manager Created new transport with session ID: a1987bb5d047457ea889411a26514044
+2025-08-10 11:06:47,219 INFO mcp.server.lowlevel.server Processing request of type ListResourcesRequest
+2025-08-10 11:06:47,232 INFO mcp.server.lowlevel.server Processing request of type ListPromptsRequest
+2025-08-10 11:07:01,250 INFO mcp.server.streamable_http_manager Created new transport with session ID: 746582644e194a1cb3fe9e249bebab29
+2025-08-10 11:07:33,160 INFO mcp.server.streamable_http_manager Created new transport with session ID: 458af1f86c694bc9b6b3508bb2b41806
+2025-08-10 11:09:54,383 INFO mcp.server.streamable_http_manager Created new transport with session ID: 327826249ab74cea95b741bb22724922
+2025-08-10 11:10:49,419 INFO mcp.server.streamable_http_manager Created new transport with session ID: 887c6ba44c2245e894d73658aaa5e014
+2025-08-10 11:10:49,425 WARNING mcp.server.transport_security Missing Content-Type header in POST request
+2025-08-10 11:11:13,881 INFO mcp.server.streamable_http_manager Created new transport with session ID: 486089188e59408e9578bf89b04b51fc
+2025-08-10 11:11:13,898 WARNING root Failed to validate request: 22 validation errors for ClientRequest
+PingRequest.method
+  Input should be 'ping' [type=literal_error, input_value='initialize', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+InitializeRequest.params.protocolVersion
+  Field required [type=missing, input_value={'capabilities': {}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+InitializeRequest.params.clientInfo
+  Field required [type=missing, input_value={'capabilities': {}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.method
+  Input should be 'completion/complete' [type=literal_error, input_value='initialize', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CompleteRequest.params.ref
+  Field required [type=missing, input_value={'capabilities': {}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CompleteRequest.params.argument
+  Field required [type=missing, input_value={'capabilities': {}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SetLevelRequest.method
+  Input should be 'logging/setLevel' [type=literal_error, input_value='initialize', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SetLevelRequest.params.level
+  Field required [type=missing, input_value={'capabilities': {}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+GetPromptRequest.method
+  Input should be 'prompts/get' [type=literal_error, input_value='initialize', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+GetPromptRequest.params.name
+  Field required [type=missing, input_value={'capabilities': {}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListPromptsRequest.method
+  Input should be 'prompts/list' [type=literal_error, input_value='initialize', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourcesRequest.method
+  Input should be 'resources/list' [type=literal_error, input_value='initialize', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ListResourceTemplatesRequest.method
+  Input should be 'resources/templates/list' [type=literal_error, input_value='initialize', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.method
+  Input should be 'resources/read' [type=literal_error, input_value='initialize', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+ReadResourceRequest.params.uri
+  Field required [type=missing, input_value={'capabilities': {}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+SubscribeRequest.method
+  Input should be 'resources/subscribe' [type=literal_error, input_value='initialize', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+SubscribeRequest.params.uri
+  Field required [type=missing, input_value={'capabilities': {}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+UnsubscribeRequest.method
+  Input should be 'resources/unsubscribe' [type=literal_error, input_value='initialize', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+UnsubscribeRequest.params.uri
+  Field required [type=missing, input_value={'capabilities': {}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+CallToolRequest.method
+  Input should be 'tools/call' [type=literal_error, input_value='initialize', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+CallToolRequest.params.name
+  Field required [type=missing, input_value={'capabilities': {}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+ListToolsRequest.method
+  Input should be 'tools/list' [type=literal_error, input_value='initialize', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.11/v/literal_error
+2025-08-10 11:11:57,565 INFO mcp.server.streamable_http_manager Created new transport with session ID: 2fe89131a4ee490d926699703fddb3b3
+2025-08-10 11:11:59,496 INFO mcp.server.streamable_http_manager Created new transport with session ID: 4b8476c3bc17413f83883491dc5591aa
+2025-08-10 11:11:59,702 INFO mcp.server.lowlevel.server Processing request of type ListToolsRequest
+2025-08-10 11:11:59,818 INFO mcp.server.lowlevel.server Processing request of type CallToolRequest
+2025-08-10 11:11:59,926 INFO mcp.server.streamable_http Terminating session: 4b8476c3bc17413f83883491dc5591aa
+2025-08-10 11:12:33,296 INFO mcp.server.streamable_http_manager Created new transport with session ID: a55833ce3a294ef7bc6a983eb7f70b3e
+2025-08-10 11:13:21,306 INFO mcp.server.streamable_http_manager StreamableHTTP session manager shutting down
+2025-08-10 11:13:24,047 INFO file_converter Starting File Converter MCP Server...
+2025-08-10 11:13:24,080 INFO mcp.server.streamable_http_manager StreamableHTTP session manager started
+2025-08-10 11:14:32,788 INFO mcp.server.streamable_http_manager Created new transport with session ID: 016ea2b7611549d2aab8446706d1ae00
+2025-08-10 11:14:55,365 INFO mcp.server.streamable_http_manager Created new transport with session ID: 42ea4b91008545f6974ae392fa42d12f
+2025-08-10 11:14:55,611 INFO mcp.server.lowlevel.server Processing request of type ListToolsRequest
+2025-08-10 11:14:55,728 INFO mcp.server.lowlevel.server Processing request of type CallToolRequest
+2025-08-10 11:14:55,932 INFO mcp.server.streamable_http Terminating session: 42ea4b91008545f6974ae392fa42d12f
+2025-08-10 11:16:33,876 INFO mcp.server.streamable_http_manager StreamableHTTP session manager shutting down
+2025-08-10 11:16:35,816 INFO file_converter Starting File Converter MCP Server...
+2025-08-10 11:16:35,839 INFO mcp.server.streamable_http_manager StreamableHTTP session manager started
+2025-08-10 11:16:47,224 INFO mcp.server.lowlevel.server Processing request of type ListResourcesRequest
+2025-08-10 11:16:47,240 INFO mcp.server.lowlevel.server Processing request of type ListPromptsRequest
+2025-08-10 11:16:58,302 INFO mcp.server.streamable_http_manager Created new transport with session ID: 9299f99659f844408874d8f4f2e80f85
+2025-08-10 11:18:51,734 INFO mcp.server.streamable_http_manager Created new transport with session ID: 01096a2978a646578ea7f2f8a6594244
+2025-08-10 11:19:03,078 INFO mcp.server.streamable_http_manager Created new transport with session ID: 5238f4f0363a4fcc9cc429484ae74b0f
+2025-08-10 11:19:07,533 INFO mcp.server.streamable_http_manager Created new transport with session ID: cd8cb4114b4e4fedb8b4182140e934b0
+2025-08-10 11:19:07,841 INFO mcp.server.lowlevel.server Processing request of type ListToolsRequest
+2025-08-10 11:19:07,946 INFO mcp.server.lowlevel.server Processing request of type CallToolRequest
+2025-08-10 11:19:08,083 INFO mcp.server.streamable_http Terminating session: cd8cb4114b4e4fedb8b4182140e934b0
+2025-08-10 11:21:26,200 INFO mcp.server.streamable_http_manager Created new transport with session ID: d8d2a34635564b0f8196ef4a9fef46ae
+2025-08-10 11:21:26,526 INFO mcp.server.lowlevel.server Processing request of type ListToolsRequest
+2025-08-10 11:21:30,181 INFO mcp.server.lowlevel.server Processing request of type CallToolRequest
+2025-08-10 11:21:30,182 INFO file_converter convert_pdf_to_image called with params: {'document_id': '1278348830657937'}
+2025-08-10 11:21:30,454 ERROR file_converter Error in convert_pdf_to_image: No input_file or file_content provided.
+Traceback (most recent call last):
+  File "C:\Users\HP\file_converter\file_convertor.py", line 98, in convert_pdf_to_image
+    input_file, temp_file = get_input_file(params, ".pdf")
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\file_converter\file_convertor.py", line 51, in get_input_file
+    raise ValueError("No input_file or file_content provided.")
+ValueError: No input_file or file_content provided.
+
+2025-08-10 11:21:33,667 INFO mcp.server.streamable_http Terminating session: d8d2a34635564b0f8196ef4a9fef46ae
+2025-08-10 11:22:42,891 INFO mcp.server.streamable_http_manager Created new transport with session ID: 7fb3ba98777842109c8bcb245ce5ca5c
+2025-08-10 11:22:43,195 INFO mcp.server.lowlevel.server Processing request of type ListToolsRequest
+2025-08-10 11:22:48,258 INFO mcp.server.lowlevel.server Processing request of type CallToolRequest
+2025-08-10 11:22:48,259 INFO file_converter convert_pdf_to_image called with params: {'document_id': '1278348830657937'}
+2025-08-10 11:22:48,262 ERROR file_converter Error in convert_pdf_to_image: No input_file or file_content provided.
+Traceback (most recent call last):
+  File "C:\Users\HP\file_converter\file_convertor.py", line 98, in convert_pdf_to_image
+    input_file, temp_file = get_input_file(params, ".pdf")
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\file_converter\file_convertor.py", line 51, in get_input_file
+    raise ValueError("No input_file or file_content provided.")
+ValueError: No input_file or file_content provided.
+
+2025-08-10 11:22:52,411 INFO mcp.server.streamable_http Terminating session: 7fb3ba98777842109c8bcb245ce5ca5c
+2025-08-10 11:24:12,391 INFO mcp.server.streamable_http_manager Created new transport with session ID: 6532970c72014f67a4dee5b372b34e2f
+2025-08-10 11:24:12,694 INFO mcp.server.lowlevel.server Processing request of type ListToolsRequest
+2025-08-10 11:24:17,822 INFO mcp.server.lowlevel.server Processing request of type CallToolRequest
+2025-08-10 11:24:17,823 INFO file_converter convert_image_to_pdf called with params: {'image_id': 'dv6X43yv'}
+2025-08-10 11:24:17,824 ERROR file_converter Error in convert_image_to_pdf: No input_file or file_content provided.
+Traceback (most recent call last):
+  File "C:\Users\HP\file_converter\file_convertor.py", line 70, in convert_image_to_pdf
+    input_file, temp_file = get_input_file(params, ".png")
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\file_converter\file_convertor.py", line 51, in get_input_file
+    raise ValueError("No input_file or file_content provided.")
+ValueError: No input_file or file_content provided.
+
+2025-08-10 11:24:30,417 INFO mcp.server.streamable_http Terminating session: 6532970c72014f67a4dee5b372b34e2f
+2025-08-10 11:26:47,182 INFO mcp.server.lowlevel.server Processing request of type ListResourcesRequest
+2025-08-10 11:26:47,196 INFO mcp.server.lowlevel.server Processing request of type ListPromptsRequest
+2025-08-10 11:26:47,527 INFO mcp.server.streamable_http_manager StreamableHTTP session manager shutting down
